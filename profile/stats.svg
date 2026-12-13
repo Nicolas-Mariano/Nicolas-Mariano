@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Estat&#237;sticas do GitHub de Nicolas Mariano de Azevedo, Rank: C</title>
-        <desc id="descId">Total de Commits  : 77, Total de PRs: 8, Contribuiu para (ano passado): 1</desc>
+        <desc id="descId">Total de Commits  : 77, Total de PRs: 8, Contribuiu para (ano passado): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -188,7 +188,7 @@
         x="274.01"
         y="12.5"
         data-testid="contribs"
-      >1</text>
+      >0</text>
     </g>
   </g>
     </svg>
